@@ -17,7 +17,7 @@ invex	OK	fetch	ok	0 doc(s)
 kapital	OK	fetch	ok	15 doc(s), DICI al 2026-10-31
 mifel	OK	fetch	ok	0 doc(s)
 monex	OK	fetch	ok	0 doc(s)
-multiva	OK	fetch	ok	57 doc(s), DICI al 2026-11-30
+multiva	OK	fetch	ok con 1 aviso(s): Sitio de la operadora sin respuesta (ErrorDescarga); se usan sus documentos guardados y la cartera de la CNBV	57 doc(s), DICI al 2026-11-30
 nafinsa	OK	fetch	ok con 1 aviso(s): Sin DICI publicado (13 de 13): BONDDIA, ENERFIN, NAF-ESG, NAF-USD, NAFCDVI, NAFCGUB, NAFFP28, NAFG-LP, NAFGUBD, NAFINDX, NAFINTR, NAFM-EX, NAFMEX7	28 doc(s), DICI al 2026-10-30
 principal	OK	fetch	ok con 1 aviso(s): Sin DICI publicado (1 de 21): MEXEQTY	66 doc(s), DICI al 2026-11-30
 punto	OK	fetch	ok	0 doc(s)
